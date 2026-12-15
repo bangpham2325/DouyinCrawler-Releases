@@ -1,22 +1,22 @@
 {
-  "version": "1.0.7",
-  "release_date": "2026-11-27",
-  "url": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.0.7/DouyinCrawler_v1.0.7_Setup.exe",
-  "download_url": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/tag/v1.0.7",
-  "sha256": "61d7682d65e1e2fb89f99d88f64a5834e335aa7e67908059264ddd7584a102f5",
-  "download_url_portable": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.0.7/DouyinCrawler_v1.0.7_Windows_Portable.zip",
-  "sha256_portable": "61d7682d65e1e2fb89f99d88f64a5834e335aa7e67908059264ddd7584a102f5",
-  "download_url_installer": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.0.7/DouyinCrawler_v1.0.7_Setup.exe",
-  "sha256_installer": "01a13480d2e7d4d43b40ea0d25efb26e19ba36ebde8bf072a39526bc94e9482a",
+  "version": "1.1.1",
+  "release_date": "2026-12-15",
+  "url": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.1.1/DouyinCrawler_v1.1.1_Setup.exe",
+  "download_url": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/tag/v1.1.1",
+  "sha256": "132f3833f20b0c78c9412be2a84a64b48c0ee503adee59ed587239085b70a194",
+  "download_url_portable": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.1.1/DouyinCrawler_v1.1.1_Windows_Portable.zip",
+  "sha256_portable": "d5bd8adf3a58d1a10ce6cf944547baf8addd4b0328b817031b4d705757e2d925",
+  "download_url_installer": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.1.1/DouyinCrawler_v1.1.1_Setup.exe",
+  "sha256_installer": "132f3833f20b0c78c9412be2a84a64b48c0ee503adee59ed587239085b70a194",
   "features": [
-    "Official v1.0.0 release",
+    "Official v1.1.1 release",
     "AI transcription + translation offline",
     "In-app video editor with CapCut-style timeline",
     "Offline HWID-based license activation"
   ],
   "changelog": [
     {
-      "text": "Official release v1.0.7",
+      "text": "Official release v1.1.1",
       "type": "new"
     },
     {
