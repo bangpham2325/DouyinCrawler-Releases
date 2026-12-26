@@ -1,35 +1,38 @@
 {
-  "version": "1.1.1",
-  "release_date": "2026-12-15",
-  "url": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.1.1/DouyinCrawler_v1.1.1_Setup.exe",
-  "download_url": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/tag/v1.1.1",
-  "sha256": "132f3833f20b0c78c9412be2a84a64b48c0ee503adee59ed587239085b70a194",
-  "download_url_portable": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.1.1/DouyinCrawler_v1.1.1_Windows_Portable.zip",
-  "sha256_portable": "d5bd8adf3a58d1a10ce6cf944547baf8addd4b0328b817031b4d705757e2d925",
-  "download_url_installer": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.1.1/DouyinCrawler_v1.1.1_Setup.exe",
-  "sha256_installer": "132f3833f20b0c78c9412be2a84a64b48c0ee503adee59ed587239085b70a194",
+  "version": "1.2.1",
+  "release_date": "2026-12-25",
+  "url": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.2.1/DouyinCrawler_v1.2.1_Setup.exe",
+  "download_url": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/tag/v1.2.1",
+  "sha256": "82517e389d2e766a40279fc9a98e4275b4ab7204639c3f1d3cb218ebcc558d60",
+  "download_url_portable": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.2.1/DouyinCrawler_v1.2.1_Windows_Portable.zip",
+  "sha256_portable": "dc286c7808acb9e50ed88838d6409e6e719395b6e2432200da40bf465a54c3d0",
+  "download_url_installer": "https://github.com/bangpham2325/DouyinCrawler-Releases/releases/download/v1.2.1/DouyinCrawler_v1.2.1_Setup.exe",
+  "sha256_installer": "82517e389d2e766a40279fc9a98e4275b4ab7204639c3f1d3cb218ebcc558d60",
   "features": [
-    "Official v1.1.1 release",
-    "AI transcription + translation offline",
-    "In-app video editor with CapCut-style timeline",
-    "Offline HWID-based license activation"
+    "Mỗi nhân vật một giọng đọc (tùy chọn, mặc định tắt)",
+    "Mẫu theo kênh lưu thêm kiểu phụ đề và kênh Telegram nhận video",
+    "Xuất video bằng card đồ họa NVIDIA, Intel hoặc AMD, lỗi thì tự dùng CPU"
   ],
   "changelog": [
     {
-      "text": "Official release v1.1.1",
+      "text": "Mỗi nhân vật một giọng đọc (tùy chọn, mặc định tắt)",
       "type": "new"
     },
     {
-      "text": "AI transcription + translation (100% offline)",
+      "text": "Mẫu theo kênh lưu thêm kiểu phụ đề và kênh Telegram nhận video",
       "type": "new"
     },
     {
-      "text": "CapCut-style timeline video editor",
+      "text": "Xuất video bằng card đồ họa NVIDIA, Intel hoặc AMD, lỗi thì tự dùng CPU",
       "type": "new"
     },
     {
-      "text": "One-time offline HWID license activation",
-      "type": "new"
+      "text": "Video có tiêu đề tiếng Việt hoặc tiếng Trung không còn lỗi khi cắt, đổi tốc độ hay mất logo",
+      "type": "fix"
+    },
+    {
+      "text": "Nút Xóa hết tệp không còn xóa tệp của khách bản web",
+      "type": "fix"
     }
   ],
   "critical": false
